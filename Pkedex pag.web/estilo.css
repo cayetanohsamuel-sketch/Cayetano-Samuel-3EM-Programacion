@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #2b2d42 0%, #1a1b26 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Carcasa roja principal de la Pokédex */
+.pokedex-consola {
+    background-color: #dc0a2d;
+    border: 6px solid #1a1a1a;
+    border-radius: 25px;
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), inset -6px -6px 0px #9e001c;
+    overflow: hidden;
+}
+
+/* Parte superior con lente y luces */
+.pokedex-top {
+    background-color: #b80724;
+    padding: 15px 25px;
+    border-bottom: 6px solid #1a1a1a;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.lente-azul {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle at 35% 35%, #7df9ff, #0077be 65%, #003f66);
+    border: 5px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px #1a1a1a, 0 0 15px #00d2ff;
+    position: relative;
+}
+
+.brillo-lente {
+    width: 14px;
+    height: 14px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    position: absolute;
+    top: 8px;
+    left: 10px;
+}
+
+.luces-pequenas {
+    display: flex;
+    gap: 10px;
+    align-self: flex-start;
+    margin-top: 5px;
+}
+
+.luz {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 3px solid #1a1a1a;
+}
+
+.luz.roja { background-color: #ff3b30; }
+.luz.amarilla { background-color: #ffcc00; }
+.luz.verde { background-color: #4cd964; }
+
+.titulo-consola {
+    font-family: 'Press Start 2P', monospace;
+    color: #ffde00;
+    font-size: 1.3rem;
+    margin-left: auto;
+    text-shadow: 3px 3px 0px #1a1a1a;
+}
+
+/* Distribución de los dos paneles */
+.pokedex-cuerpo {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.panel-izquierdo, .panel-derecho {
+    flex: 1;
+    min-width: 320px;
+    padding: 25px;
+}
+
+.bisagra {
+    width: 18px;
+    background: linear-gradient(90deg, #8a0018, #ff3b5c, #8a0018);
+    border-left: 4px solid #1a1a1a;
+    border-right: 4px solid #1a1a1a;
+}
+
+/* Marco gris de la pantalla izquierda */
+.marco-pantalla {
+    background-color: #dedede;
+    border: 4px solid #1a1a1a;
+    border-radius: 15px 15px 15px 45px;
+    padding: 15px 20px;
+    box-shadow: inset -4px -4px 0px #a8a8a8;
+}
+
+.luces-marco {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.luces-marco span {
+    width: 10px;
+    height: 10px;
+    background-color: #dc0a2d;
+    border: 2px solid #1a1a1a;
+    border-radius: 50%;
+}
+
+.pantalla-principal {
+    background: radial-gradient(circle, #ffffff 30%, #d8f3dc 100%);
+    border: 4px solid #1a1a1a;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+}
+
+.numero-poke {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.8rem;
+    background-color: #1a1a1a;
+    color: #ffde00;
+    padding: 5px 10px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.pantalla-principal img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+    filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.3));
+}
+
+.pantalla-principal h2 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 1.1rem;
+    color: #1a1a1a;
+    margin-top: 5px;
+}
+
+.detalles-marco {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    padding: 0 10px;
+}
+
+.boton-rojo-chico {
+    width: 22px;
+    height: 22px;
+    background-color: #dc0a2d;
+    border: 3px solid #1a1a1a;
+    border-radius: 50%;
+}
+
+.bocina {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bocina span {
+    width: 35px;
+    height: 4px;
+    background-color: #1a1a1a;
+    border-radius: 2px;
+}
+
+/* Botones Anterior y Siguiente */
+.controles-fisicos {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-nav {
+    flex: 1;
+    background-color: #222;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.75rem;
+    padding: 14px 10px;
+    border: 3px solid #000;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #000;
+}
+
+.btn-nav:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #000;
+}
+
+/* Pantalla verde derecha */
+.pantalla-datos {
+    background-color: #51ad60;
+    border: 4px solid #1a1a1a;
+    border-radius: 12px;
+    padding: 18px;
+    color: #0f2912;
+    box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.35);
+    margin-bottom: 20px;
+}
+
+.fila-tipos {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.tipo {
+    padding: 4px 12px;
+    border-radius: 6px;
+    border: 2px solid #1a1a1a;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 0 #1a1a1a;
+}
+
+.Planta  { background-color: #4caf50; }
+.Veneno  { background-color: #9c27b0; }
+.Fuego   { background-color: #ff5722; }
+.Volador { background-color: #673ab7; }
+.Agua    { background-color: #2196f3; }
+.Bicho   { background-color: #8bc34a; }
+
+.texto-descripcion {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    font-weight: 500;
+    margin-bottom: 15px;
+    min-height: 70px;
+}
+
+.medidas {
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px dashed #1f4d26;
+    padding-top: 10px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.7rem;
+}
+
+/* Teclado azul de 10 botones */
+.etiqueta-teclado {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.65rem;
+    color: #ffde00;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 0 #1a1a1a;
+}
+
+.teclado-azul {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.btn-poke {
+    background-color: #28aafd;
+    border: 3px solid #1a1a1a;
+    border-radius: 8px;
+    padding: 10px 4px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.65rem;
+    color: #1a1a1a;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #115c8c;
+}
+
+.btn-poke:hover {
+    background-color: #66c4ff;
+}
+
+.btn-poke.activo {
+    background-color: #ffde00;
+    box-shadow: 0 4px 0 #b39b00;
+}
+
+.creditos {
+    margin-top: 20px;
+    text-align: center;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: #9e001c;
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid #1a1a1a;
+}
+
+@media (max-width: 720px) {
+    .bisagra { display: none; }
+}

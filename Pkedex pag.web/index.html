@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Kanto #001 - #010</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="pokedex-consola">
+        <!-- Parte superior de la Pokédex (Lente y luces) -->
+        <div class="pokedex-top">
+            <div class="lente-azul">
+                <div class="brillo-lente"></div>
+            </div>
+            <div class="luces-pequenas">
+                <span class="luz roja"></span>
+                <span class="luz amarilla"></span>
+                <span class="luz verde"></span>
+            </div>
+            <h1 class="titulo-consola">POKÉDEX</h1>
+        </div>
+
+        <!-- Cuerpo dividido en 2 paneles -->
+        <div class="pokedex-cuerpo">
+            
+            <!-- PANEL IZQUIERDO: Pantalla del Pokémon y controles -->
+            <div class="panel-izquierdo">
+                <div class="marco-pantalla">
+                    <div class="luces-marco">
+                        <span></span><span></span>
+                    </div>
+                    
+                    <div class="pantalla-principal" id="pantalla-fondo">
+                        <span class="numero-poke" id="poke-numero">#001</span>
+                        <img id="poke-imagen" src="" alt="Pokémon">
+                        <h2 id="poke-nombre">Bulbasaur</h2>
+                    </div>
+
+                    <div class="detalles-marco">
+                        <span class="boton-rojo-chico"></span>
+                        <div class="bocina">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controles físicos de la Pokédex -->
+                <div class="controles-fisicos">
+                    <button id="btn-anterior" class="btn-nav" title="Anterior">◀ Anterior</button>
+                    <button id="btn-siguiente" class="btn-nav" title="Siguiente">Siguiente ▶</button>
+                </div>
+            </div>
+
+            <!-- Bisagra central -->
+            <div class="bisagra"></div>
+
+            <!-- PANEL DERECHO: Pantalla verde de datos y botones numéricos -->
+            <div class="panel-derecho">
+                <div class="pantalla-datos">
+                    <div class="fila-tipos" id="poke-tipos"></div>
+                    <p class="texto-descripcion" id="poke-descripcion"></p>
+                    <div class="medidas">
+                        <span id="poke-altura">Altura: 0.7 m</span>
+                        <span id="poke-peso">Peso: 6.9 kg</span>
+                    </div>
+                </div>
+
+                <!-- Teclado azul clásico de 10 botones (del 001 al 010) -->
+                <p class="etiqueta-teclado">SELECCIONA UN POKÉMON:</p>
+                <div class="teclado-azul" id="teclado-botones"></div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
